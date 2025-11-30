@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+}
+body{
+    background-color: hsl(0, 0%, 10%);
+}
+.to-do-list{
+    text-align: center;
+    margin-top: 100px;
+}
+h1{
+    color: #fff;
+    font-size: 4rem;
+}
+button{
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 10px 20px;
+    margin: 5px;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.5 ease;
+}
+.add-task{
+    background-color: hsl(125, 47%, 54%);
+}
+.add-task:hover{
+    background-color: hsl(125, 47%, 44%);
+}
+.delete-task{
+    background-color: hsl(10, 90%, 50%);
+}
+.delete-task:hover{
+    background-color: hsl(10, 90%, 40%);
+}
+.move-task{
+    background-color: hsl(207, 90%, 64%);
+}
+.move-task:hover{
+    background-color: hsl(207, 90%, 54%);
+}
+input[type="text"]{
+    font-size: 1.5rem;
+    padding: 10px;
+    border: 2px solid hsla(0, 0, 80%, 0.5);
+    border-radius: 6px;
+    color: hsla(0, 0%, 0%, 0.5);
+}
+ol{
+    padding: 0;
+}
+li{
+    font-size: 1.1rem;
+    padding: 15px;
+    background-color: hsl(0, 0%, 97%);
+    margin-bottom: 10px;
+    border: 3px solid hsla(0, 0, 85%, 0.75);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+}
+.text{
+    flex: 1;
+}
+.delete-task, .move-task{
+    padding: 8px 12px;
+    font-size: 1.25rem;
+    margin-left: 10px;
+}
